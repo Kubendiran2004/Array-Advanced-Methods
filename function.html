@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions in js</title>
+</head>
+
+<body>
+    <script>
+        function ispositive(num) {
+            return (num >= 0)
+        }
+        console.log(ispositive(0));
+
+        //hoisting 
+        console.log(findproduct(4, 7));
+        function findproduct(a, b) {
+            return (a * b)
+        }
+//default parameters
+function greet(name="there"){
+    console.log('hi',name);
+}
+greet()
+greet("kubea")
+
+//recursion-function calling it self
+//factorial-product of first n numbers
+function factorial(n){
+    if (n==1)
+    return n
+return n * factorial(n-1)
+}
+console.log(factorial(4))
+
+//function expression
+//assigned to a variable as object
+let arr = [2,3,4,5,6]
+let findsum = function(arr){
+   let sum = 0
+    for(let val of arr){
+        sum = sum + val
+    } return sum
+}
+console.log(findsum(arr));
+//arrow function
+const volume = (l,b,h) => {return l*b*h}
+console.log(volume(7,8,9));
+//findsum=arrow
+const sumofarr = (arr) => {
+    sum = 0
+    for(val of arr){
+        sum = sum + val
+    }return sum
+}
+console.log(sumofarr(arr));
+// area of circle
+let area = radicus => Math.PI*radicus*radicus
+console.log(area(6));
+//variale arguments
+let prod = function(...args){
+    let result = 1
+    for(val of args)
+    result = result * val 
+return result
+}
+console.log(prod(7,8,9,10));
+
+</script>
+</body>
+
+</html>

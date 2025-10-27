@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Script</title>
+</head>
+
+<body>
+    <h1>Guess the Number from 1 to 10</h1>
+    <input id="guessnumber">
+    <button onclick="check()">check</button>
+    <p id="result">you are wrong/right</p>
+    <p>Your'e score</p>
+    <script>
+        var guessnumber = document.getElementById("guessnumber")
+        var result = document.getElementById("result")
+        var randomNumber = Math.floor(Math.random()*10)+1
+        function check() {
+            var enterednumber = guessnumber.value
+            if (randomNumber == enterednumber) {
+                console.log("right")
+                result.textContent="right"
+            }
+            else {
+                console.log("wrong")
+            }
+        }
+    </script>
+</body>
+
+</html>
